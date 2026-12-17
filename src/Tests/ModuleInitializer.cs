@@ -14,6 +14,7 @@
     [ModuleInitializer]
     public static void InitOther()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         VerifierSettings.InitializePlugins();
         // must run after Init, since it replaces the pdf converter registered by Initialize
         Ghostscript.RegisterPdfConverter();
